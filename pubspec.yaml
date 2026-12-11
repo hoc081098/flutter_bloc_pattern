@@ -21,7 +21,7 @@ topics:
 dependencies:
   flutter:
     sdk: flutter
-  rxdart_ext: ^0.3.0
+  rxdart_ext: ^0.4.0
   flutter_provider: ^2.1.0
 
 dev_dependencies:
