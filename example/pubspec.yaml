@@ -8,7 +8,7 @@ environment:
   flutter: '>=3.10.0'
 
 dependencies:
-  rxdart_ext: ^0.3.0
+  rxdart_ext: ^0.4.0
   flutter_bloc_pattern:
   flutter:
     sdk: flutter
